@@ -1,0 +1,35 @@
+{
+  "app": {
+    "title": "Tickets",
+    "ticket": "Ticket {name}",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "all": "All",
+    "search": "Search...",
+    "clearFilters": "Clear filters",
+    "updating": "Updating...",
+    "notFound": "Ticket not found",
+    "save": "Save",
+    "saving": "Saving...",
+    "cancel": "Cancel",
+    "back": "Back"
+  },
+  "ticket": {
+    "customer": "Customer",
+    "subject": "Subject",
+    "priority": "Priority",
+    "status": "Status",
+    "createdAt": "Created",
+    "description": "Description"
+  },
+  "priority": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High"
+  },
+  "status": {
+    "open": "Open",
+    "in_progress": "In progress",
+    "closed": "Closed"
+  }
+}

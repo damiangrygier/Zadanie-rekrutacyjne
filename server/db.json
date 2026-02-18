@@ -1,0 +1,94 @@
+{
+  "tickets": [
+    {
+      "id": 1,
+      "customerName": "Jan Kowalski",
+      "subject": "Problem z logowaniem",
+      "description": "Nie mogę się zalogować do systemu od wczoraj.",
+      "priority": "high",
+      "status": "open",
+      "createdAt": "2024-02-06T10:30:00"
+    },
+    {
+      "id": 2,
+      "customerName": "Maria Nowak",
+      "subject": "Błąd podczas wysyłania formularza",
+      "description": "Formularz kontaktowy nie wysyła danych. Wyświetla się błąd 500.",
+      "priority": "high",
+      "status": "in_progress",
+      "createdAt": "2024-02-07T14:15:00"
+    },
+    {
+      "id": 3,
+      "customerName": "Piotr Lewandowski",
+      "subject": "Prośba o dodanie nowej funkcji",
+      "description": "Chciałbym mieć możliwość eksportu danych do PDF.",
+      "priority": "medium",
+      "status": "open",
+      "createdAt": "2024-02-08T09:00:00"
+    },
+    {
+      "id": 4,
+      "customerName": "Katarzyna Wojcik",
+      "subject": "Powolne ładowanie strony",
+      "description": "Strona główna ładuje się bardzo długo. Zajmuje to ponad 30 sekund.",
+      "priority": "medium",
+      "status": "in_progress",
+      "createdAt": "2024-02-09T11:45:00"
+    },
+    {
+      "id": 5,
+      "customerName": "Tomasz Szymański",
+      "subject": "Pytanie dotyczące subskrypcji",
+      "description": "Jak mogę anulować moją subskrypcję premium?",
+      "priority": "low",
+      "status": "closed",
+      "createdAt": "2024-02-10T16:20:00"
+    },
+    {
+      "id": 6,
+      "customerName": "Anna Kowalczyk",
+      "subject": "Problem z logowaniem",
+      "description": "Nie mogę zalogować się na konto — dostaję komunikat o błędnym haśle, mimo że je resetowałam.",
+      "priority": "high",
+      "status": "open",
+      "createdAt": "2024-02-12T09:15:00"
+    },
+    {
+      "id": 7,
+      "customerName": "Michał Nowak",
+      "subject": "Faktura VAT za ostatni miesiąc",
+      "description": "Czy mogę otrzymać fakturę VAT za styczeń oraz zmienić dane do faktury na firmowe?",
+      "priority": "medium",
+      "status": "in_progress",
+      "createdAt": "2024-02-13T11:42:00"
+    },
+    {
+      "id": 8,
+      "customerName": "Katarzyna Zielińska",
+      "subject": "Błąd w płatności kartą",
+      "description": "Płatność kartą została odrzucona, a środki wyglądają na zablokowane. Proszę o weryfikację transakcji.",
+      "priority": "high",
+      "status": "open",
+      "createdAt": "2024-02-14T14:05:00"
+    },
+    {
+      "id": 9,
+      "customerName": "Piotr Wiśniewski",
+      "subject": "Prośba o zmianę planu",
+      "description": "Chcę przejść z planu Basic na Premium - jak mogę to zrobić?",
+      "priority": "low",
+      "status": "closed",
+      "createdAt": "2024-02-15T08:30:00"
+    },
+    {
+      "id": 10,
+      "customerName": "Magdalena Lewandowska",
+      "subject": "Sugestia funkcji w aplikacji",
+      "description": "Czy planujecie dodać możliwość eksportu danych do CSV?",
+      "priority": "medium",
+      "status": "open",
+      "createdAt": "2024-02-16T17:55:00"
+    }
+  ]
+}

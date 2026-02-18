@@ -1,0 +1,46 @@
+@use 'colors' as *;
+
+:root {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  padding: $space-24;
+
+  &__header {
+    padding: 0 $space-24;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__title {
+    font-size: $main-font-size;
+    font-weight: $font-weight-bold;
+  }
+}
+
+.card {
+  border: 1px solid $secondary;
+  border-radius: $space-12;
+  padding: $space-16;
+}
+
+.lang-btn {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: $border;
+  border: 1px solid $secondary;
+  font-size: $small-font-size;
+  font-weight: $font-weight-semibold;
+  cursor: pointer;
+}

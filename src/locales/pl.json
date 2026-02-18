@@ -1,0 +1,35 @@
+{
+  "app": {
+    "title": "Zgłoszenia",
+    "ticket": "Zgłoszenie {name}",
+    "loading": "Ładowanie...",
+    "error": "Wystąpił błąd",
+    "all": "Wszystkie",
+    "search": "Wyszukaj...",
+    "clearFilters": "Wyczyść filtry",
+    "updating": "Aktualizowanie...",
+    "notFound": "Zgłoszenie nie znalezione",
+    "save": "Zapisz",
+    "saving": "Zapisywanie...",
+    "cancel": "Anuluj",
+    "back": "Powrót"
+  },
+  "ticket": {
+    "customer": "Klient",
+    "subject": "Temat",
+    "priority": "Priorytet",
+    "status": "Status",
+    "createdAt": "Utworzono",
+    "description": "Opis"
+  },
+  "priority": {
+    "low": "Niski",
+    "medium": "Średni",
+    "high": "Wysoki"
+  },
+  "status": {
+    "open": "Otwarte",
+    "in_progress": "W toku",
+    "closed": "Zamknięte"
+  }
+}
